@@ -3,10 +3,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body,h1,h2,h3,p,ul{margin:0}
 ul{padding:0;list-style:none}
 a{color:inherit;text-decoration:none}
-img,svg{display:block;max-width:100%}
-.thumb{display:block;position:relative;overflow:hidden;aspect-ratio:16/9}
-.thumb img{width:100%;height:100%;object-fit:cover}
-.video-title,.video-state,.label,.state{display:block}
+img,svg{display:block;max-width:100%}.label,.state{display:block}
 h1,h2,h3{text-wrap:balance}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 body{background:#8c1c2b;color:#2b1216;font:400 1.1875rem/1.5 "Old Standard TT",Georgia,serif;padding:2.5rem 3vw}
@@ -30,12 +27,16 @@ h2{font-size:1.7rem;margin-bottom:.8rem}
 :focus-visible{outline:3px solid #8c1c2b;outline-offset:3px}
 nav{margin-bottom:2.2rem;border-bottom:1px solid #2b121655}
 .topic{margin-bottom:.9rem}.topic h3{display:inline;font-size:1.1875rem}.topic h3::after{content:". "}.topic p{display:inline}
-.videos{grid-column:1/-1;border-top:6px double #2b1216;margin-top:2.5rem;padding-top:1.6rem}
-.videos ul{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem}
-.video{position:relative}.video+.video::before{content:"";position:absolute;left:-1.5rem;top:0;bottom:0;border-left:1px solid #2b1216}
-.thumb{background:#2b1216;background-image:radial-gradient(#f7d9cb 28%,transparent 30%);background-size:8px 8px}
-.video:nth-child(2) .thumb{background-image:repeating-linear-gradient(45deg,#f7d9cb 0 2px,transparent 2px 7px)}
-.video:nth-child(3) .thumb{background-image:repeating-linear-gradient(0deg,#f7d9cb 0 2px,transparent 2px 6px)}
-.thumb img{filter:grayscale(1) contrast(1.1)}
-.video-title{font-weight:700;font-size:1.35rem;margin-top:.7rem}.video-state{font-style:italic}
-@media(max-width:760px){body{padding:0}.sheet{padding:1rem 5vw 3rem}.page{grid-template-columns:minmax(0,1fr)}.about{columns:1}aside{border-left:0;border-top:6px double #2b1216;margin-top:2rem;padding:1.5rem 0 0}.videos ul{grid-template-columns:1fr;gap:1.8rem}.video+.video::before{display:none}}
+@media(max-width:760px){body{padding:0}.sheet{padding:1rem 5vw 3rem}.page{grid-template-columns:minmax(0,1fr)}.about{columns:1}aside{border-left:0;border-top:6px double #2b1216;margin-top:2rem;padding:1.5rem 0 0}}
+/* Movement */
+.press{display:inline-block;animation:press .5s cubic-bezier(.2,.8,.3,1) both}
+@keyframes press{from{opacity:0;transform:translateY(-.25em) scale(1.25)}60%{opacity:1;transform:translateY(.03em) scale(.98)}to{opacity:1;transform:none}}
+.today{grid-column:1/-1;border-top:6px double #2b1216;margin-top:2.5rem;padding-top:1.6rem;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;gap:3vw;align-items:center}
+.gears{width:100%;overflow:visible}
+.time{font:400 clamp(2.6rem,5vw,4.4rem)/1 "Abril Fatface",Georgia,serif;font-variant-numeric:tabular-nums;color:#8c1c2b;margin:.3rem 0 .6rem}
+.date{font-weight:700;font-size:1.35rem}.day{font-style:italic}
+.sky{text-align:center;font-style:italic}.moon{width:9rem;margin:0 auto .6rem}
+.lead h1{padding-bottom:.18em;background:linear-gradient(100deg,#2b1216 42%,#b8862f 50%,#2b1216 58%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 9s ease-in-out infinite}
+@keyframes foil{0%,55%{background-position:100% 0}100%{background-position:0 0}}
+@media(max-width:760px){.today{grid-template-columns:minmax(0,1fr);text-align:center;gap:1.6rem}}
+@media(prefers-reduced-motion:reduce){.lead h1{background:none;color:inherit}}

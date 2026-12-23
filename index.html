@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Brass Almanac | Odd and true stories from history</title>
-<meta name="description" content="Short videos about forgotten people, failed inventions and days that went wrong.">
+<meta name="description" content="Stories about forgotten people, failed inventions and days that went wrong.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,7 @@
 <main class="page">
   <article class="lead">
     <h1><span data-t="headline">The past was stranger than you were told</span></h1>
-    <p class="intro"><span data-t="intro">Short videos about forgotten people, failed inventions and days that went wrong.</span></p>
+    <p class="intro"><span data-t="intro">Stories about forgotten people, failed inventions and days that went wrong.</span></p>
     <div class="about"><p><span data-t="about">An almanac was the book people kept by the door, full of dates, weather and useful oddities. The Brass Almanac keeps up the habit, one true story at a time.</span></p></div>
   </article>
   <aside>
@@ -29,10 +29,15 @@
     <h2>In these pages</h2>
     <ul data-topics></ul>
   </aside>
-  <section class="videos"><h2>Moving pictures</h2><ul data-videos></ul></section>
+  <section class="today" aria-label="Today">
+    <svg class="gears" viewBox="15 -55 450 365" aria-hidden="true"></svg>
+    <div><h2>Today</h2><p class="time" role="timer" aria-live="off"></p><p class="date"></p><p class="day"></p></div>
+    <div class="sky"><svg class="moon" viewBox="-52 -52 104 104" aria-hidden="true"><circle r="50" fill="#2b1216"/><path fill="#fff3df"/></svg><p class="phase"></p></div>
+  </section>
 </main>
 </div>
 <script src="site.js"></script>
 <script src="app.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
